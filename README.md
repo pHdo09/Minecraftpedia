@@ -7,7 +7,7 @@ filtros, links entre artigos, receitas com grade de crafting e uma página de es
 
 **Tecnologias:** Streamlit (Community Cloud), Python, MongoDB Atlas, pymongo, pandas.
 
-- **Aplicação:** _cole aqui o link do Streamlit_
+- **Aplicação:** https://minecraftpedia.streamlit.app/
 - **Código:** https://github.com/pHdo09/Minecraftpedia
 - **Grupo:** Pedro Henrique Ito Rocha, Felipe Tatsuyuki Matsuo, Gustavo Henrique de Oliveira Magalhães, Guilherme Bisse.
 
