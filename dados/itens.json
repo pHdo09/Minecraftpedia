@@ -1,0 +1,766 @@
+[
+  {
+    "nome": "Tronco",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Tábua",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Graveto",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Pedra Lapidada",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Pedra",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Carvão",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Areia",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Vidro",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Argila",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Tijolo",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Linha",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Trigo",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Minério de Ferro Bruto",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Lingote de Ferro",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Minério de Ouro Bruto",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Incomum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Lingote de Ouro",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Incomum",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Diamante",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Raro",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Lingote de Netherita",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Épico",
+    "efeito": null,
+    "classes": [
+      "Material"
+    ]
+  },
+  {
+    "nome": "Pão",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 5
+    }
+  },
+  {
+    "nome": "Batata",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 1
+    }
+  },
+  {
+    "nome": "Batata Assada",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 5
+    }
+  },
+  {
+    "nome": "Carne Crua",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 3
+    }
+  },
+  {
+    "nome": "Bife",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 8
+    }
+  },
+  {
+    "nome": "Peixe Cru",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 2
+    }
+  },
+  {
+    "nome": "Peixe Cozido",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 5
+    }
+  },
+  {
+    "nome": "Bancada",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Fornalha",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Alto-forno",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Defumador",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Baú",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Tocha",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Placa de Madeira",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Degrau de Pedra",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 64,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Bloco"
+    ]
+  },
+  {
+    "nome": "Picareta de Pedra",
+    "dano_base": 3,
+    "area_de_ataque": 1,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Ferramenta"
+    ],
+    "desgastavel": {
+      "durabilidade": 131,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Picareta de Ferro",
+    "dano_base": 4,
+    "area_de_ataque": 1,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Ferramenta"
+    ],
+    "desgastavel": {
+      "durabilidade": 250,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Machado de Ferro",
+    "dano_base": 9,
+    "area_de_ataque": 1,
+    "repulsao": 1,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Ferramenta"
+    ],
+    "desgastavel": {
+      "durabilidade": 250,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Espada de Ferro",
+    "dano_base": 6,
+    "area_de_ataque": 2,
+    "repulsao": 1,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Arma"
+    ],
+    "desgastavel": {
+      "durabilidade": 250,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Espada de Diamante",
+    "dano_base": 7,
+    "area_de_ataque": 2,
+    "repulsao": 1,
+    "pilha_maxima": 1,
+    "raridade": "Raro",
+    "efeito": null,
+    "classes": [
+      "Arma"
+    ],
+    "desgastavel": {
+      "durabilidade": 1561,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Espada de Netherita",
+    "dano_base": 8,
+    "area_de_ataque": 2,
+    "repulsao": 1,
+    "pilha_maxima": 1,
+    "raridade": "Épico",
+    "efeito": null,
+    "classes": [
+      "Arma"
+    ],
+    "desgastavel": {
+      "durabilidade": 2031,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Arco",
+    "dano_base": 6,
+    "area_de_ataque": 0,
+    "repulsao": 1,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Arma"
+    ],
+    "desgastavel": {
+      "durabilidade": 384,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Capacete de Ferro",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Armadura"
+    ],
+    "desgastavel": {
+      "durabilidade": 165,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Peitoral de Ferro",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": null,
+    "classes": [
+      "Armadura"
+    ],
+    "desgastavel": {
+      "durabilidade": 240,
+      "equipavel": true,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Velocidade",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Incomum",
+    "efeito": {
+      "nome": "Velocidade",
+      "nivel": 1
+    },
+    "classes": [
+      "Poção"
+    ],
+    "consumivel": {
+      "lancavel": true,
+      "fome_recuperada": null
+    }
+  },
+  {
+    "nome": "Lentidão",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": {
+      "nome": "Lentidão",
+      "nivel": 2
+    },
+    "classes": [
+      "Poção"
+    ],
+    "desgastavel": {
+      "durabilidade": 250,
+      "equipavel": true,
+      "encantamento": "Eficiência I"
+    }
+  },
+  {
+    "nome": "Força",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Raro",
+    "efeito": {
+      "nome": "Força",
+      "nivel": 3
+    },
+    "classes": [
+      "Poção"
+    ],
+    "desgastavel": {
+      "durabilidade": 1561,
+      "equipavel": true,
+      "encantamento": "Afiação II"
+    }
+  },
+  {
+    "nome": "Fraqueza",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": {
+      "nome": "Fraqueza",
+      "nivel": 4
+    },
+    "classes": [],
+    "desgastavel": {
+      "durabilidade": 100,
+      "equipavel": false,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Regeneração",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Raro",
+    "efeito": {
+      "nome": "Regeneração",
+      "nivel": 5
+    },
+    "classes": [],
+    "consumivel": {
+      "lancavel": true,
+      "fome_recuperada": null
+    }
+  },
+  {
+    "nome": "Veneno",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Incomum",
+    "efeito": {
+      "nome": "Veneno",
+      "nivel": 6
+    },
+    "classes": [],
+    "desgastavel": {
+      "durabilidade": 200,
+      "equipavel": true,
+      "encantamento": "Proteção I"
+    }
+  },
+  {
+    "nome": "Fome",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Comum",
+    "efeito": {
+      "nome": "Fome",
+      "nivel": 7
+    },
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 6
+    }
+  },
+  {
+    "nome": "Saturação",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Raro",
+    "efeito": {
+      "nome": "Saturação",
+      "nivel": 8
+    },
+    "classes": [
+      "Alimento"
+    ],
+    "consumivel": {
+      "lancavel": false,
+      "fome_recuperada": 8
+    }
+  },
+  {
+    "nome": "Invisibilidade",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Épico",
+    "efeito": {
+      "nome": "Invisibilidade",
+      "nivel": 9
+    },
+    "classes": [],
+    "desgastavel": {
+      "durabilidade": 64,
+      "equipavel": false,
+      "encantamento": null
+    }
+  },
+  {
+    "nome": "Resistência",
+    "dano_base": 0,
+    "area_de_ataque": 0,
+    "repulsao": 0,
+    "pilha_maxima": 1,
+    "raridade": "Épico",
+    "efeito": {
+      "nome": "Resistência",
+      "nivel": 10
+    },
+    "classes": [
+      "Poção"
+    ],
+    "consumivel": {
+      "lancavel": true,
+      "fome_recuperada": null
+    }
+  }
+]

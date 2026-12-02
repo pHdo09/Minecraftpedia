@@ -1,0 +1,92 @@
+[
+  {
+    "nome": "Item_Dropado_1",
+    "data_de_criacao": {
+      "$date": "2024-03-01T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Diamante"
+  },
+  {
+    "nome": "Item_Dropado_2",
+    "data_de_criacao": {
+      "$date": "2024-03-02T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Carvão"
+  },
+  {
+    "nome": "Item_Dropado_3",
+    "data_de_criacao": {
+      "$date": "2024-03-03T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Pão"
+  },
+  {
+    "nome": "Item_Dropado_4",
+    "data_de_criacao": {
+      "$date": "2024-03-04T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Espada de Ferro"
+  },
+  {
+    "nome": "Item_Dropado_5",
+    "data_de_criacao": {
+      "$date": "2024-03-05T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Tocha"
+  },
+  {
+    "nome": "Item_Dropado_6",
+    "data_de_criacao": {
+      "$date": "2024-03-06T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Vidro"
+  },
+  {
+    "nome": "Item_Dropado_7",
+    "data_de_criacao": {
+      "$date": "2024-03-07T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Tábua"
+  },
+  {
+    "nome": "Item_Dropado_8",
+    "data_de_criacao": {
+      "$date": "2024-03-08T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Bife"
+  },
+  {
+    "nome": "Item_Dropado_9",
+    "data_de_criacao": {
+      "$date": "2024-03-09T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Areia"
+  },
+  {
+    "nome": "Item_Dropado_10",
+    "data_de_criacao": {
+      "$date": "2024-03-10T00:00:00Z"
+    },
+    "quebravel": true,
+    "hitbox": 1,
+    "item": "Tijolo"
+  }
+]

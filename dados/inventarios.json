@@ -1,0 +1,207 @@
+[
+  {
+    "id_inventario": 1,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Espada de Ferro",
+        "quantidade": 1,
+        "mostrar_durabilidade_atual": 0
+      }
+    ],
+    "jogador": {
+      "slot_hotbar_selecionado": 0
+    }
+  },
+  {
+    "id_inventario": 2,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Tábua",
+        "quantidade": 64,
+        "mostrar_durabilidade_atual": 0
+      }
+    ],
+    "jogador": {
+      "slot_hotbar_selecionado": 1
+    }
+  },
+  {
+    "id_inventario": 3,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Picareta de Pedra",
+        "quantidade": 1,
+        "mostrar_durabilidade_atual": 0
+      }
+    ],
+    "jogador": {
+      "slot_hotbar_selecionado": 2
+    }
+  },
+  {
+    "id_inventario": 4,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Picareta de Ferro",
+        "quantidade": 1,
+        "mostrar_durabilidade_atual": 0
+      }
+    ],
+    "jogador": {
+      "slot_hotbar_selecionado": 3
+    }
+  },
+  {
+    "id_inventario": 5,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Espada de Diamante",
+        "quantidade": 1,
+        "mostrar_durabilidade_atual": 0
+      }
+    ],
+    "jogador": {
+      "slot_hotbar_selecionado": 4
+    }
+  },
+  {
+    "id_inventario": 6,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Pão",
+        "quantidade": 12,
+        "mostrar_durabilidade_atual": 0
+      }
+    ]
+  },
+  {
+    "id_inventario": 7,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Bife",
+        "quantidade": 5,
+        "mostrar_durabilidade_atual": 0
+      }
+    ]
+  },
+  {
+    "id_inventario": 8,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Batata Assada",
+        "quantidade": 3,
+        "mostrar_durabilidade_atual": 0
+      }
+    ]
+  },
+  {
+    "id_inventario": 9,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Arco",
+        "quantidade": 1,
+        "mostrar_durabilidade_atual": 0
+      }
+    ]
+  },
+  {
+    "id_inventario": 10,
+    "numero_de_slots": 36,
+    "classe_inventario": "Jogador",
+    "slots": [
+      {
+        "numero_slot": 0,
+        "item": "Capacete de Ferro",
+        "quantidade": 1,
+        "mostrar_durabilidade_atual": 0
+      }
+    ]
+  },
+  {
+    "id_inventario": 11,
+    "numero_de_slots": 27,
+    "classe_inventario": "Baú",
+    "slots": [],
+    "bau": {
+      "expansivel": false,
+      "coordenadas_bau": 200,
+      "dimensao": "OW_Steve",
+      "tipo_dimensao": "Overworld"
+    }
+  },
+  {
+    "id_inventario": 12,
+    "numero_de_slots": 54,
+    "classe_inventario": "Baú Grande",
+    "slots": [],
+    "bau": {
+      "expansivel": true,
+      "coordenadas_bau": 201,
+      "dimensao": "OW_Alex",
+      "tipo_dimensao": "Overworld"
+    }
+  },
+  {
+    "id_inventario": 13,
+    "numero_de_slots": 27,
+    "classe_inventario": "Baú",
+    "slots": [],
+    "bau": {
+      "expansivel": false,
+      "coordenadas_bau": 202,
+      "dimensao": "OW_Notch",
+      "tipo_dimensao": "Overworld"
+    }
+  },
+  {
+    "id_inventario": 14,
+    "numero_de_slots": 54,
+    "classe_inventario": "Baú Grande",
+    "slots": [],
+    "bau": {
+      "expansivel": true,
+      "coordenadas_bau": 203,
+      "dimensao": "OW_Herobrine",
+      "tipo_dimensao": "Overworld"
+    }
+  },
+  {
+    "id_inventario": 15,
+    "numero_de_slots": 27,
+    "classe_inventario": "Baú",
+    "slots": [],
+    "bau": {
+      "expansivel": false,
+      "coordenadas_bau": 204,
+      "dimensao": "OW_Miner",
+      "tipo_dimensao": "Overworld"
+    }
+  }
+]

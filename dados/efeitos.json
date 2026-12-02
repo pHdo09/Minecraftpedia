@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Velocidade",
+    "nivel": 1,
+    "tempo_de_efeito": 200,
+    "tipo_de_efeito": "Positivo"
+  },
+  {
+    "nome": "Lentidão",
+    "nivel": 2,
+    "tempo_de_efeito": 200,
+    "tipo_de_efeito": "Negativo"
+  },
+  {
+    "nome": "Força",
+    "nivel": 3,
+    "tempo_de_efeito": 300,
+    "tipo_de_efeito": "Positivo"
+  },
+  {
+    "nome": "Fraqueza",
+    "nivel": 4,
+    "tempo_de_efeito": 300,
+    "tipo_de_efeito": "Negativo"
+  },
+  {
+    "nome": "Regeneração",
+    "nivel": 5,
+    "tempo_de_efeito": 150,
+    "tipo_de_efeito": "Positivo"
+  },
+  {
+    "nome": "Veneno",
+    "nivel": 6,
+    "tempo_de_efeito": 100,
+    "tipo_de_efeito": "Negativo"
+  },
+  {
+    "nome": "Fome",
+    "nivel": 7,
+    "tempo_de_efeito": 250,
+    "tipo_de_efeito": "Negativo"
+  },
+  {
+    "nome": "Saturação",
+    "nivel": 8,
+    "tempo_de_efeito": 50,
+    "tipo_de_efeito": "Positivo"
+  },
+  {
+    "nome": "Invisibilidade",
+    "nivel": 9,
+    "tempo_de_efeito": 400,
+    "tipo_de_efeito": "Positivo"
+  },
+  {
+    "nome": "Resistência",
+    "nivel": 10,
+    "tempo_de_efeito": 350,
+    "tipo_de_efeito": "Positivo"
+  }
+]

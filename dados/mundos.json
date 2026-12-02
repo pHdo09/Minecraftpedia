@@ -1,0 +1,247 @@
+[
+  {
+    "save": "save_steve01",
+    "seed": 123456,
+    "nome": "Mundo de Steve",
+    "dificuldade": "Normal",
+    "permitir_comandos": true,
+    "tipo": "Padrão",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": true,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Steve01",
+    "dimensoes": [
+      {
+        "nome": "OW_Steve",
+        "aparencia_visual": "Verde e Azul",
+        "pode_dormir": true,
+        "portais": [
+          {
+            "tipo_do_portal": "Portal do Nether",
+            "coordenadas": 300
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "save": "save_alex02",
+    "seed": 234567,
+    "nome": "Reino de Alex",
+    "dificuldade": "Difícil",
+    "permitir_comandos": false,
+    "tipo": "Grande Bioma",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": true,
+    "gerar_estruturas": true,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Alex02",
+    "dimensoes": [
+      {
+        "nome": "OW_Alex",
+        "aparencia_visual": "Deserto e Selva",
+        "pode_dormir": true,
+        "portais": [
+          {
+            "tipo_do_portal": "Portal do End",
+            "coordenadas": 301
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "save": "save_notch03",
+    "seed": 345678,
+    "nome": "Terra de Notch",
+    "dificuldade": "Fácil",
+    "permitir_comandos": true,
+    "tipo": "Padrão",
+    "modo": "Criativo",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": true,
+    "experimentos": true,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Notch03",
+    "dimensoes": [
+      {
+        "nome": "OW_Notch",
+        "aparencia_visual": "Planície Infinita",
+        "pode_dormir": true,
+        "portais": [
+          {
+            "tipo_do_portal": "Portal do Nether",
+            "coordenadas": 302
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "save": "save_herobrine04",
+    "seed": 456789,
+    "nome": "Sombra de Herobrine",
+    "dificuldade": "Difícil",
+    "permitir_comandos": false,
+    "tipo": "Amplificado",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": true,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Herobrine04",
+    "dimensoes": [
+      {
+        "nome": "OW_Herobrine",
+        "aparencia_visual": "Sombrio",
+        "pode_dormir": false,
+        "portais": [
+          {
+            "tipo_do_portal": "Portal do End",
+            "coordenadas": 303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "save": "save_miner05",
+    "seed": 567890,
+    "nome": "Mina do Miner",
+    "dificuldade": "Normal",
+    "permitir_comandos": false,
+    "tipo": "Padrão",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": false,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Miner05",
+    "dimensoes": [
+      {
+        "nome": "OW_Miner",
+        "aparencia_visual": "Montanhoso",
+        "pode_dormir": true,
+        "portais": [
+          {
+            "tipo_do_portal": "Portal do Nether",
+            "coordenadas": 304
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "save": "save_builder06",
+    "seed": 678901,
+    "nome": "Cidade do Builder",
+    "dificuldade": "Pacífico",
+    "permitir_comandos": true,
+    "tipo": "Padrão",
+    "modo": "Criativo",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": true,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Builder06",
+    "dimensoes": [
+      {
+        "nome": "OW_Builder",
+        "aparencia_visual": "Urbano",
+        "pode_dormir": true,
+        "portais": []
+      }
+    ]
+  },
+  {
+    "save": "save_explorer07",
+    "seed": 789012,
+    "nome": "Expedição Explorer",
+    "dificuldade": "Normal",
+    "permitir_comandos": false,
+    "tipo": "Padrão",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": true,
+    "gerar_estruturas": true,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Explorer07",
+    "dimensoes": [
+      {
+        "nome": "OW_Explorer",
+        "aparencia_visual": "Selvagem",
+        "pode_dormir": true,
+        "portais": []
+      }
+    ]
+  },
+  {
+    "save": "save_warrior08",
+    "seed": 890123,
+    "nome": "Arena do Warrior",
+    "dificuldade": "Difícil",
+    "permitir_comandos": true,
+    "tipo": "Padrão",
+    "modo": "Sobrevivência Hardcore",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": true,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Warrior08",
+    "dimensoes": [
+      {
+        "nome": "OW_Warrior",
+        "aparencia_visual": "Árido",
+        "pode_dormir": true,
+        "portais": []
+      }
+    ]
+  },
+  {
+    "save": "save_farmer09",
+    "seed": 901234,
+    "nome": "Fazenda do Farmer",
+    "dificuldade": "Fácil",
+    "permitir_comandos": false,
+    "tipo": "Padrão",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": false,
+    "experimentos": false,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Farmer09",
+    "dimensoes": [
+      {
+        "nome": "OW_Farmer",
+        "aparencia_visual": "Fértil",
+        "pode_dormir": true,
+        "portais": []
+      }
+    ]
+  },
+  {
+    "save": "save_enchanter10",
+    "seed": 112233,
+    "nome": "Torre do Enchanter",
+    "dificuldade": "Normal",
+    "permitir_comandos": false,
+    "tipo": "Padrão",
+    "modo": "Sobrevivência",
+    "gerar_bau_bonus": false,
+    "gerar_estruturas": true,
+    "experimentos": true,
+    "pacote_de_dados": "Vanilla",
+    "jogador": "Enchanter10",
+    "dimensoes": [
+      {
+        "nome": "OW_Enchanter",
+        "aparencia_visual": "Místico",
+        "pode_dormir": true,
+        "portais": []
+      }
+    ]
+  }
+]

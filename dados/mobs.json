@@ -1,0 +1,580 @@
+[
+  {
+    "nome": "Zumbi",
+    "vida": 20,
+    "dano_base": 3,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 95,
+    "pulo": 1,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 16,
+    "prociavel": true,
+    "armadura": 2,
+    "item_carregavel": 1,
+    "classe_mob": "Hostil",
+    "efeito": {
+      "nome": "Velocidade",
+      "nivel": 1
+    },
+    "hostil": {
+      "sensibilidade_ao_sol": true,
+      "spawn_no_escuro": true,
+      "barra_de_vida_visivel": false,
+      "e_boss": false
+    },
+    "drops": [
+      {
+        "item": "Batata",
+        "quantidade_maxima": 1
+      },
+      {
+        "item": "Lingote de Ferro",
+        "quantidade_maxima": 1
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Floresta",
+        "taxa_de_spawn": 25
+      },
+      {
+        "bioma": "Deserto",
+        "taxa_de_spawn": 15
+      },
+      {
+        "bioma": "Praia",
+        "taxa_de_spawn": 12
+      }
+    ],
+    "spawn_dimensoes": [
+      {
+        "dimensao": "OW_Steve",
+        "taxa_de_spawn": 10
+      }
+    ]
+  },
+  {
+    "nome": "Esqueleto",
+    "vida": 20,
+    "dano_base": 4,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 16,
+    "prociavel": true,
+    "armadura": 0,
+    "item_carregavel": 1,
+    "classe_mob": "Hostil",
+    "efeito": {
+      "nome": "Lentidão",
+      "nivel": 2
+    },
+    "hostil": {
+      "sensibilidade_ao_sol": true,
+      "spawn_no_escuro": true,
+      "barra_de_vida_visivel": false,
+      "e_boss": false
+    },
+    "drops": [
+      {
+        "item": "Arco",
+        "quantidade_maxima": 1
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Caverna Escura",
+        "taxa_de_spawn": 20
+      },
+      {
+        "bioma": "Deserto",
+        "taxa_de_spawn": 10
+      },
+      {
+        "bioma": "Montanha",
+        "taxa_de_spawn": 10
+      }
+    ],
+    "spawn_dimensoes": [
+      {
+        "dimensao": "OW_Alex",
+        "taxa_de_spawn": 8
+      }
+    ]
+  },
+  {
+    "nome": "Creeper",
+    "vida": 20,
+    "dano_base": 0,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 90,
+    "pulo": 1,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 16,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Hostil",
+    "efeito": {
+      "nome": "Força",
+      "nivel": 3
+    },
+    "hostil": {
+      "sensibilidade_ao_sol": false,
+      "spawn_no_escuro": true,
+      "barra_de_vida_visivel": false,
+      "e_boss": false
+    },
+    "drops": [],
+    "spawn_biomas": [
+      {
+        "bioma": "Montanha",
+        "taxa_de_spawn": 15
+      },
+      {
+        "bioma": "Selva",
+        "taxa_de_spawn": 12
+      }
+    ],
+    "spawn_dimensoes": [
+      {
+        "dimensao": "OW_Notch",
+        "taxa_de_spawn": 5
+      }
+    ]
+  },
+  {
+    "nome": "Aranha",
+    "vida": 16,
+    "dano_base": 2,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 110,
+    "pulo": 2,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 16,
+    "prociavel": true,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Hostil",
+    "efeito": {
+      "nome": "Fraqueza",
+      "nivel": 4
+    },
+    "hostil": {
+      "sensibilidade_ao_sol": false,
+      "spawn_no_escuro": true,
+      "barra_de_vida_visivel": false,
+      "e_boss": false
+    },
+    "drops": [
+      {
+        "item": "Linha",
+        "quantidade_maxima": 2
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Selva",
+        "taxa_de_spawn": 20
+      },
+      {
+        "bioma": "Floresta",
+        "taxa_de_spawn": 15
+      },
+      {
+        "bioma": "Caverna Escura",
+        "taxa_de_spawn": 10
+      },
+      {
+        "bioma": "Pântano",
+        "taxa_de_spawn": 10
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Bruxa",
+    "vida": 26,
+    "dano_base": 3,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 16,
+    "prociavel": true,
+    "armadura": 0,
+    "item_carregavel": 1,
+    "classe_mob": "Hostil",
+    "efeito": {
+      "nome": "Regeneração",
+      "nivel": 5
+    },
+    "hostil": {
+      "sensibilidade_ao_sol": false,
+      "spawn_no_escuro": true,
+      "barra_de_vida_visivel": false,
+      "e_boss": false
+    },
+    "drops": [
+      {
+        "item": "Graveto",
+        "quantidade_maxima": 6
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Pântano",
+        "taxa_de_spawn": 18
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Vaca",
+    "vida": 10,
+    "dano_base": 0,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 90,
+    "pulo": 1,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 10,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Pacífico",
+    "efeito": {
+      "nome": "Veneno",
+      "nivel": 6
+    },
+    "pacifico": {
+      "domesticavel": true,
+      "comportamento_de_fuga": true,
+      "montavel": false
+    },
+    "drops": [
+      {
+        "item": "Carne Crua",
+        "quantidade_maxima": 3
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Planície",
+        "taxa_de_spawn": 30
+      },
+      {
+        "bioma": "Savana",
+        "taxa_de_spawn": 10
+      }
+    ],
+    "spawn_dimensoes": [
+      {
+        "dimensao": "OW_Miner",
+        "taxa_de_spawn": 20
+      }
+    ]
+  },
+  {
+    "nome": "Porco",
+    "vida": 10,
+    "dano_base": 0,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 90,
+    "pulo": 1,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 10,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Pacífico",
+    "efeito": {
+      "nome": "Fome",
+      "nivel": 7
+    },
+    "pacifico": {
+      "domesticavel": true,
+      "comportamento_de_fuga": true,
+      "montavel": false
+    },
+    "drops": [
+      {
+        "item": "Carne Crua",
+        "quantidade_maxima": 3
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Planície",
+        "taxa_de_spawn": 20
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Ovelha",
+    "vida": 8,
+    "dano_base": 0,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 90,
+    "pulo": 1,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 10,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Pacífico",
+    "efeito": {
+      "nome": "Saturação",
+      "nivel": 8
+    },
+    "pacifico": {
+      "domesticavel": true,
+      "comportamento_de_fuga": true,
+      "montavel": false
+    },
+    "drops": [
+      {
+        "item": "Carne Crua",
+        "quantidade_maxima": 2
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Colinas",
+        "taxa_de_spawn": 25
+      },
+      {
+        "bioma": "Planície",
+        "taxa_de_spawn": 20
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Cavalo",
+    "vida": 15,
+    "dano_base": 0,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 140,
+    "pulo": 2,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 10,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Pacífico",
+    "efeito": {
+      "nome": "Invisibilidade",
+      "nivel": 9
+    },
+    "pacifico": {
+      "domesticavel": true,
+      "comportamento_de_fuga": true,
+      "montavel": true
+    },
+    "drops": [],
+    "spawn_biomas": [
+      {
+        "bioma": "Savana",
+        "taxa_de_spawn": 20
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Gato",
+    "vida": 10,
+    "dano_base": 2,
+    "folego": 300,
+    "hitbox": 1,
+    "velocidade": 120,
+    "pulo": 1,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 10,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Pacífico",
+    "efeito": {
+      "nome": "Resistência",
+      "nivel": 10
+    },
+    "pacifico": {
+      "domesticavel": true,
+      "comportamento_de_fuga": true,
+      "montavel": false
+    },
+    "drops": [
+      {
+        "item": "Linha",
+        "quantidade_maxima": 2
+      }
+    ],
+    "spawn_biomas": [
+      {
+        "bioma": "Praia",
+        "taxa_de_spawn": 5
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Enderman",
+    "vida": 40,
+    "dano_base": 7,
+    "folego": 300,
+    "hitbox": 3,
+    "velocidade": 100,
+    "pulo": 3,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 64,
+    "prociavel": true,
+    "armadura": 0,
+    "item_carregavel": 1,
+    "classe_mob": "Neutro",
+    "efeito": {
+      "nome": "Velocidade",
+      "nivel": 1
+    },
+    "neutro": {
+      "sofreu_ataque": false,
+      "domesticavel": false
+    },
+    "drops": [],
+    "spawn_biomas": [],
+    "spawn_dimensoes": [
+      {
+        "dimensao": "OW_Herobrine",
+        "taxa_de_spawn": 15
+      }
+    ]
+  },
+  {
+    "nome": "Lobo",
+    "vida": 8,
+    "dano_base": 4,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 110,
+    "pulo": 2,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 16,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Neutro",
+    "efeito": {
+      "nome": "Lentidão",
+      "nivel": 2
+    },
+    "neutro": {
+      "sofreu_ataque": true,
+      "domesticavel": true
+    },
+    "drops": [],
+    "spawn_biomas": [
+      {
+        "bioma": "Colinas",
+        "taxa_de_spawn": 15
+      },
+      {
+        "bioma": "Floresta",
+        "taxa_de_spawn": 12
+      }
+    ],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Piglin",
+    "vida": 20,
+    "dano_base": 5,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 16,
+    "prociavel": true,
+    "armadura": 4,
+    "item_carregavel": 1,
+    "classe_mob": "Neutro",
+    "efeito": {
+      "nome": "Força",
+      "nivel": 3
+    },
+    "neutro": {
+      "sofreu_ataque": false,
+      "domesticavel": false
+    },
+    "drops": [
+      {
+        "item": "Lingote de Ouro",
+        "quantidade_maxima": 1
+      }
+    ],
+    "spawn_biomas": [],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Abelha",
+    "vida": 10,
+    "dano_base": 2,
+    "folego": 300,
+    "hitbox": 1,
+    "velocidade": 90,
+    "pulo": 1,
+    "xp_dropavel": 3,
+    "raio_de_deteccao": 8,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Neutro",
+    "efeito": {
+      "nome": "Fraqueza",
+      "nivel": 4
+    },
+    "neutro": {
+      "sofreu_ataque": false,
+      "domesticavel": false
+    },
+    "drops": [],
+    "spawn_biomas": [],
+    "spawn_dimensoes": []
+  },
+  {
+    "nome": "Panda",
+    "vida": 20,
+    "dano_base": 0,
+    "folego": 300,
+    "hitbox": 2,
+    "velocidade": 80,
+    "pulo": 1,
+    "xp_dropavel": 5,
+    "raio_de_deteccao": 10,
+    "prociavel": false,
+    "armadura": 0,
+    "item_carregavel": 0,
+    "classe_mob": "Neutro",
+    "efeito": {
+      "nome": "Regeneração",
+      "nivel": 5
+    },
+    "neutro": {
+      "sofreu_ataque": false,
+      "domesticavel": false
+    },
+    "drops": [],
+    "spawn_biomas": [],
+    "spawn_dimensoes": []
+  }
+]

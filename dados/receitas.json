@@ -1,0 +1,1004 @@
+[
+  {
+    "receita": "Receita_Tábua",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Tábua",
+    "quantidade_resultado": 4,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Tronco",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Graveto",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Graveto",
+    "quantidade_resultado": 4,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Bancada",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Bancada",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Fornalha",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Fornalha",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 7,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 9,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Baú",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Baú",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 7,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 9,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Tocha",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Tocha",
+    "quantidade_resultado": 4,
+    "ingredientes": [
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Placa_Madeira",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Placa de Madeira",
+    "quantidade_resultado": 3,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Picareta_Pedra",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Picareta de Pedra",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Picareta_Ferro",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Picareta de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Machado_Ferro",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Machado de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Espada_Ferro",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Espada de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 2,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Espada_Diamante",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Espada de Diamante",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 2,
+        "item": "Diamante",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Diamante",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Arco",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Arco",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 2,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Linha",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Linha",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Graveto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 9,
+        "item": "Linha",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Capacete_Ferro",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Capacete de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Armadura_Ferro",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Peitoral de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 7,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 9,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Pão",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Pão",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Trigo",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Trigo",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Trigo",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Alto_Forno",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Alto-forno",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 3,
+        "item": "Lingote de Ferro",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Fornalha",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 7,
+        "item": "Pedra",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Pedra",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 9,
+        "item": "Pedra",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Defumador",
+    "tipo_de_crafting": "Bancada",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Defumador",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 2,
+        "item": "Tronco",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 4,
+        "item": "Tronco",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 5,
+        "item": "Fornalha",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 6,
+        "item": "Tronco",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 8,
+        "item": "Tronco",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Ferro_Lingote",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Lingote de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Minério de Ferro Bruto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Ouro_Lingote",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Lingote de Ouro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Minério de Ouro Bruto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Vidro",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Vidro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Areia",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Pedra",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Pedra",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Pedra Lapidada",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Tijolo",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Tijolo",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Argila",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Carvão",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Carvão",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Tronco",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Tábua",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Batata_Assada",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Batata Assada",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Batata",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Bife_Fornalha",
+    "tipo_de_crafting": "Fornalha",
+    "tempo_para_o_crafting": 10,
+    "item_resultado": "Bife",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Carne Crua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Ferro_Lingote_Alto_Forno",
+    "tipo_de_crafting": "Alto-forno",
+    "tempo_para_o_crafting": 5,
+    "item_resultado": "Lingote de Ferro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Minério de Ferro Bruto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Ouro_Lingote_Alto_Forno",
+    "tipo_de_crafting": "Alto-forno",
+    "tempo_para_o_crafting": 5,
+    "item_resultado": "Lingote de Ouro",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Minério de Ouro Bruto",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Bife_Defumador",
+    "tipo_de_crafting": "Defumador",
+    "tempo_para_o_crafting": 5,
+    "item_resultado": "Bife",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Carne Crua",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Peixe_Cozido_Defumador",
+    "tipo_de_crafting": "Defumador",
+    "tempo_para_o_crafting": 5,
+    "item_resultado": "Peixe Cozido",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Peixe Cru",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Carvão",
+        "quantidade": 1,
+        "combustivel": true
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Bife_Fogueira",
+    "tipo_de_crafting": "Fogueira",
+    "tempo_para_o_crafting": 30,
+    "item_resultado": "Bife",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Carne Crua",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Peixe_Cozido_Fogueira",
+    "tipo_de_crafting": "Fogueira",
+    "tempo_para_o_crafting": 30,
+    "item_resultado": "Peixe Cozido",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Peixe Cru",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Degrau_Pedra",
+    "tipo_de_crafting": "Cortador de Pedra",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Degrau de Pedra",
+    "quantidade_resultado": 2,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Pedra",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  },
+  {
+    "receita": "Receita_Espada_Netherita",
+    "tipo_de_crafting": "Mesa de Ferraria",
+    "tempo_para_o_crafting": null,
+    "item_resultado": "Espada de Netherita",
+    "quantidade_resultado": 1,
+    "ingredientes": [
+      {
+        "posicao_slot": 1,
+        "item": "Espada de Diamante",
+        "quantidade": 1,
+        "combustivel": false
+      },
+      {
+        "posicao_slot": 2,
+        "item": "Lingote de Netherita",
+        "quantidade": 1,
+        "combustivel": false
+      }
+    ]
+  }
+]

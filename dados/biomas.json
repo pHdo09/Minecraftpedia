@@ -1,0 +1,237 @@
+[
+  {
+    "nome": "Floresta",
+    "altitude_media": 70,
+    "temperatura": 15,
+    "tipo_de_precipitacao": "Chuva",
+    "cor_da_folhagem": "Verde",
+    "cor_da_agua": "Azul",
+    "dimensao": "OW_Steve",
+    "estruturas": [
+      {
+        "nome": "Mansão",
+        "variante": "Floresta",
+        "extensao": 80
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Madeira",
+        "taxa_de_geracao": 100
+      },
+      {
+        "bloco": "Terra",
+        "taxa_de_geracao": 60
+      }
+    ]
+  },
+  {
+    "nome": "Deserto",
+    "altitude_media": 65,
+    "temperatura": 35,
+    "tipo_de_precipitacao": "Nenhuma",
+    "cor_da_folhagem": "Amarelo",
+    "cor_da_agua": "Turquesa",
+    "dimensao": "OW_Alex",
+    "estruturas": [
+      {
+        "nome": "Templo",
+        "variante": "Deserto",
+        "extensao": 20
+      },
+      {
+        "nome": "Vila",
+        "variante": "Deserto",
+        "extensao": 45
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Areia",
+        "taxa_de_geracao": 90
+      }
+    ]
+  },
+  {
+    "nome": "Planície",
+    "altitude_media": 68,
+    "temperatura": 20,
+    "tipo_de_precipitacao": "Chuva",
+    "cor_da_folhagem": "Verde Claro",
+    "cor_da_agua": "Azul",
+    "dimensao": "OW_Notch",
+    "estruturas": [
+      {
+        "nome": "Vila",
+        "variante": "Planície",
+        "extensao": 50
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Terra",
+        "taxa_de_geracao": 80
+      }
+    ]
+  },
+  {
+    "nome": "Caverna Escura",
+    "altitude_media": 20,
+    "temperatura": 10,
+    "tipo_de_precipitacao": "Nenhuma",
+    "cor_da_folhagem": "Cinza",
+    "cor_da_agua": "Preto",
+    "dimensao": "OW_Herobrine",
+    "estruturas": [
+      {
+        "nome": "Fortaleza",
+        "variante": "Caverna Escura",
+        "extensao": 100
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Diamante",
+        "taxa_de_geracao": 20
+      },
+      {
+        "bloco": "Minério de Ouro",
+        "taxa_de_geracao": 15
+      },
+      {
+        "bloco": "Obsidiana",
+        "taxa_de_geracao": 5
+      }
+    ]
+  },
+  {
+    "nome": "Montanha",
+    "altitude_media": 120,
+    "temperatura": 5,
+    "tipo_de_precipitacao": "Neve",
+    "cor_da_folhagem": "Verde Escuro",
+    "cor_da_agua": "Azul Claro",
+    "dimensao": "OW_Miner",
+    "estruturas": [
+      {
+        "nome": "Iglu",
+        "variante": "Montanha",
+        "extensao": 10
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Pedra",
+        "taxa_de_geracao": 100
+      },
+      {
+        "bloco": "Minério de Ferro",
+        "taxa_de_geracao": 30
+      }
+    ]
+  },
+  {
+    "nome": "Savana",
+    "altitude_media": 70,
+    "temperatura": 28,
+    "tipo_de_precipitacao": "Nenhuma",
+    "cor_da_folhagem": "Amarelo Claro",
+    "cor_da_agua": "Azul",
+    "dimensao": "OW_Builder",
+    "estruturas": [
+      {
+        "nome": "Vila",
+        "variante": "Savana",
+        "extensao": 48
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Terra",
+        "taxa_de_geracao": 70
+      }
+    ]
+  },
+  {
+    "nome": "Selva",
+    "altitude_media": 75,
+    "temperatura": 25,
+    "tipo_de_precipitacao": "Chuva",
+    "cor_da_folhagem": "Verde Vívido",
+    "cor_da_agua": "Azul Esverdeado",
+    "dimensao": "OW_Explorer",
+    "estruturas": [
+      {
+        "nome": "Templo",
+        "variante": "Selva",
+        "extensao": 25
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Madeira",
+        "taxa_de_geracao": 100
+      }
+    ]
+  },
+  {
+    "nome": "Praia",
+    "altitude_media": 64,
+    "temperatura": 22,
+    "tipo_de_precipitacao": "Chuva",
+    "cor_da_folhagem": "Verde",
+    "cor_da_agua": "Azul Turquesa",
+    "dimensao": "OW_Warrior",
+    "estruturas": [
+      {
+        "nome": "Naufrágio",
+        "variante": "Praia",
+        "extensao": 15
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Areia",
+        "taxa_de_geracao": 100
+      }
+    ]
+  },
+  {
+    "nome": "Pântano",
+    "altitude_media": 62,
+    "temperatura": 18,
+    "tipo_de_precipitacao": "Chuva",
+    "cor_da_folhagem": "Verde Oliva",
+    "cor_da_agua": "Marrom",
+    "dimensao": "OW_Farmer",
+    "estruturas": [
+      {
+        "nome": "Cabana_Pantano",
+        "variante": "Pântano",
+        "extensao": 12
+      }
+    ],
+    "blocos_gerados": [
+      {
+        "bloco": "Terra",
+        "taxa_de_geracao": 60
+      }
+    ]
+  },
+  {
+    "nome": "Colinas",
+    "altitude_media": 90,
+    "temperatura": 12,
+    "tipo_de_precipitacao": "Neve",
+    "cor_da_folhagem": "Verde",
+    "cor_da_agua": "Azul",
+    "dimensao": "OW_Enchanter",
+    "estruturas": [],
+    "blocos_gerados": [
+      {
+        "bloco": "Pedra",
+        "taxa_de_geracao": 70
+      }
+    ]
+  }
+]

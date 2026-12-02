@@ -1,0 +1,514 @@
+[
+  {
+    "nickname": "Steve01",
+    "vida": 20,
+    "dano_base": 4,
+    "fome": 20,
+    "experiencia": 0,
+    "folego": 300,
+    "armadura": 0,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "inventario": 1,
+    "efeito": {
+      "nome": "Velocidade",
+      "nivel": 1
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-01-09T00:00:00Z"
+        },
+        "mob": "Gato",
+        "name_tag": "Miau",
+        "coordenadas": 104
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Graveto",
+        "quantidade": 16
+      },
+      {
+        "item": "Tronco",
+        "quantidade": 32
+      },
+      {
+        "item": "Velocidade",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Madeira",
+        "quantidade": 45
+      },
+      {
+        "bloco": "Terra",
+        "quantidade": 12
+      }
+    ]
+  },
+  {
+    "nickname": "Alex02",
+    "vida": 20,
+    "dano_base": 4,
+    "fome": 18,
+    "experiencia": 150,
+    "folego": 300,
+    "armadura": 4,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "inventario": 2,
+    "efeito": {
+      "nome": "Lentidão",
+      "nivel": 2
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-02-05T00:00:00Z"
+        },
+        "mob": "Lobo",
+        "name_tag": "Fenrir",
+        "coordenadas": 109
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Areia",
+        "quantidade": 64
+      },
+      {
+        "item": "Lentidão",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Areia",
+        "quantidade": 20
+      },
+      {
+        "bloco": "Madeira",
+        "quantidade": 30
+      },
+      {
+        "bloco": "Vidro",
+        "quantidade": 16
+      }
+    ]
+  },
+  {
+    "nickname": "Notch03",
+    "vida": 20,
+    "dano_base": 5,
+    "fome": 20,
+    "experiencia": 9999,
+    "folego": 300,
+    "armadura": 20,
+    "hitbox": 2,
+    "velocidade": 120,
+    "pulo": 1,
+    "inventario": 3,
+    "efeito": {
+      "nome": "Força",
+      "nivel": 3
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-02-04T00:00:00Z"
+        },
+        "mob": "Cavalo",
+        "name_tag": null,
+        "coordenadas": 108
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Diamante",
+        "quantidade": 12
+      },
+      {
+        "item": "Força",
+        "quantidade": 1
+      },
+      {
+        "item": "Lingote de Netherita",
+        "quantidade": 1
+      },
+      {
+        "item": "Lingote de Ouro",
+        "quantidade": 20
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Diamante",
+        "quantidade": 64
+      },
+      {
+        "bloco": "Madeira",
+        "quantidade": 50
+      },
+      {
+        "bloco": "Obsidiana",
+        "quantidade": 14
+      },
+      {
+        "bloco": "Pedra",
+        "quantidade": 100
+      },
+      {
+        "bloco": "Vidro",
+        "quantidade": 32
+      }
+    ]
+  },
+  {
+    "nickname": "Herobrine04",
+    "vida": 20,
+    "dano_base": 6,
+    "fome": 15,
+    "experiencia": 500,
+    "folego": 250,
+    "armadura": 10,
+    "hitbox": 2,
+    "velocidade": 90,
+    "pulo": 1,
+    "inventario": 4,
+    "efeito": {
+      "nome": "Fraqueza",
+      "nivel": 4
+    },
+    "domesticacoes": [],
+    "coletas": [
+      {
+        "item": "Fraqueza",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Obsidiana",
+        "quantidade": 40
+      },
+      {
+        "bloco": "Pedra",
+        "quantidade": 64
+      }
+    ]
+  },
+  {
+    "nickname": "Miner05",
+    "vida": 20,
+    "dano_base": 3,
+    "fome": 12,
+    "experiencia": 80,
+    "folego": 300,
+    "armadura": 6,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "inventario": 5,
+    "efeito": {
+      "nome": "Regeneração",
+      "nivel": 5
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-02-03T00:00:00Z"
+        },
+        "mob": "Gato",
+        "name_tag": "Sombra",
+        "coordenadas": 107
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Carvão",
+        "quantidade": 48
+      },
+      {
+        "item": "Minério de Ferro Bruto",
+        "quantidade": 30
+      },
+      {
+        "item": "Minério de Ouro Bruto",
+        "quantidade": 8
+      },
+      {
+        "item": "Regeneração",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Baú",
+        "quantidade": 2
+      },
+      {
+        "bloco": "Pedra",
+        "quantidade": 128
+      },
+      {
+        "bloco": "Terra",
+        "quantidade": 30
+      }
+    ]
+  },
+  {
+    "nickname": "Builder06",
+    "vida": 18,
+    "dano_base": 3,
+    "fome": 20,
+    "experiencia": 40,
+    "folego": 300,
+    "armadura": 2,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "inventario": 6,
+    "efeito": {
+      "nome": "Veneno",
+      "nivel": 6
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-01-07T00:00:00Z"
+        },
+        "mob": "Ovelha",
+        "name_tag": "Fofinha",
+        "coordenadas": 102
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Pedra Lapidada",
+        "quantidade": 64
+      },
+      {
+        "item": "Veneno",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Madeira",
+        "quantidade": 210
+      },
+      {
+        "bloco": "Pedra",
+        "quantidade": 320
+      },
+      {
+        "bloco": "Terra",
+        "quantidade": 40
+      },
+      {
+        "bloco": "Vidro",
+        "quantidade": 64
+      }
+    ]
+  },
+  {
+    "nickname": "Explorer07",
+    "vida": 20,
+    "dano_base": 4,
+    "fome": 10,
+    "experiencia": 220,
+    "folego": 280,
+    "armadura": 8,
+    "hitbox": 2,
+    "velocidade": 110,
+    "pulo": 1,
+    "inventario": 7,
+    "efeito": {
+      "nome": "Fome",
+      "nivel": 7
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-01-08T00:00:00Z"
+        },
+        "mob": "Cavalo",
+        "name_tag": "Trovão",
+        "coordenadas": 103
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Fome",
+        "quantidade": 1
+      },
+      {
+        "item": "Linha",
+        "quantidade": 6
+      },
+      {
+        "item": "Peixe Cru",
+        "quantidade": 5
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Baú",
+        "quantidade": 1
+      },
+      {
+        "bloco": "Madeira",
+        "quantidade": 8
+      }
+    ]
+  },
+  {
+    "nickname": "Warrior08",
+    "vida": 20,
+    "dano_base": 8,
+    "fome": 20,
+    "experiencia": 600,
+    "folego": 300,
+    "armadura": 18,
+    "hitbox": 2,
+    "velocidade": 95,
+    "pulo": 1,
+    "inventario": 8,
+    "efeito": {
+      "nome": "Saturação",
+      "nivel": 8
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-02-01T00:00:00Z"
+        },
+        "mob": "Lobo",
+        "name_tag": "Rex",
+        "coordenadas": 105
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Saturação",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Obsidiana",
+        "quantidade": 10
+      }
+    ]
+  },
+  {
+    "nickname": "Farmer09",
+    "vida": 20,
+    "dano_base": 2,
+    "fome": 20,
+    "experiencia": 30,
+    "folego": 300,
+    "armadura": 0,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "inventario": 9,
+    "efeito": {
+      "nome": "Invisibilidade",
+      "nivel": 9
+    },
+    "domesticacoes": [
+      {
+        "data_domesticacao": {
+          "$date": "2024-01-05T00:00:00Z"
+        },
+        "mob": "Vaca",
+        "name_tag": "Mimosa",
+        "coordenadas": 100
+      },
+      {
+        "data_domesticacao": {
+          "$date": "2024-01-06T00:00:00Z"
+        },
+        "mob": "Porco",
+        "name_tag": "Bacon",
+        "coordenadas": 101
+      },
+      {
+        "data_domesticacao": {
+          "$date": "2024-02-02T00:00:00Z"
+        },
+        "mob": "Ovelha",
+        "name_tag": "Algodão",
+        "coordenadas": 106
+      }
+    ],
+    "coletas": [
+      {
+        "item": "Batata",
+        "quantidade": 25
+      },
+      {
+        "item": "Carne Crua",
+        "quantidade": 10
+      },
+      {
+        "item": "Invisibilidade",
+        "quantidade": 1
+      },
+      {
+        "item": "Trigo",
+        "quantidade": 40
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Terra",
+        "quantidade": 90
+      }
+    ]
+  },
+  {
+    "nickname": "Enchanter10",
+    "vida": 20,
+    "dano_base": 4,
+    "fome": 17,
+    "experiencia": 999,
+    "folego": 300,
+    "armadura": 12,
+    "hitbox": 2,
+    "velocidade": 100,
+    "pulo": 1,
+    "inventario": 10,
+    "efeito": {
+      "nome": "Resistência",
+      "nivel": 10
+    },
+    "domesticacoes": [],
+    "coletas": [
+      {
+        "item": "Resistência",
+        "quantidade": 1
+      }
+    ],
+    "blocos_colocados": [
+      {
+        "bloco": "Baú",
+        "quantidade": 3
+      },
+      {
+        "bloco": "Obsidiana",
+        "quantidade": 4
+      },
+      {
+        "bloco": "Vidro",
+        "quantidade": 6
+      }
+    ]
+  }
+]

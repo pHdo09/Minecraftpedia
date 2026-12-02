@@ -1,0 +1,142 @@
+[
+  {
+    "nome": "Pedra",
+    "durabilidade": 50,
+    "condicao_de_quebra": 1,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 1,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Terra",
+    "durabilidade": 10,
+    "condicao_de_quebra": 0,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 2,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Madeira",
+    "durabilidade": 30,
+    "condicao_de_quebra": 1,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 3,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Areia",
+    "durabilidade": 5,
+    "condicao_de_quebra": 0,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 4,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Minério de Ferro",
+    "durabilidade": 60,
+    "condicao_de_quebra": 2,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 5,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Minério de Ouro",
+    "durabilidade": 60,
+    "condicao_de_quebra": 2,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 6,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Diamante",
+    "durabilidade": 100,
+    "condicao_de_quebra": 3,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 7,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Obsidiana",
+    "durabilidade": 500,
+    "condicao_de_quebra": 4,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": false,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 8,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Vidro",
+    "durabilidade": 5,
+    "condicao_de_quebra": 0,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": true,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 9,
+      "numero_slot": 0
+    }
+  },
+  {
+    "nome": "Baú",
+    "durabilidade": 50,
+    "condicao_de_quebra": 1,
+    "hitbox": 1,
+    "dropavel": true,
+    "interagivel": true,
+    "quebravel": true,
+    "coletavel": true,
+    "slot_referencia": {
+      "inventario": 10,
+      "numero_slot": 0
+    }
+  }
+]
