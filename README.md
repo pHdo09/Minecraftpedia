@@ -73,17 +73,6 @@ Os dois caminhos apagam e recriam as 10 coleções, com validação e índices. 
 streamlit run app.py
 ```
 
-## 4. Deploy no Streamlit Community Cloud
-1. Suba a pasta para um repositório **público** no GitHub (o `.gitignore` protege o `secrets.toml`).
-2. Em https://share.streamlit.io → **Create app** → repositório, branch `main`, arquivo `app.py`.
-   (Se o app da Parte 1 já está publicado, basta dar push: ele reinstala as dependências.)
-3. Em **Advanced settings → Secrets** (ou depois em **Settings → Secrets**), troque a `DATABASE_URL` por:
-   ```toml
-   MONGODB_URI = "mongodb+srv://usuario:senha@cluster0.xxxxx.mongodb.net/"
-   MONGODB_DB = "minecraftpedia"
-   ```
-4. **Deploy** (ou **Reboot app**).
-
 ## Buscas do Trabalho 3 em MongoDB
 As 3 buscas do Grupo C (Minecraft):
 1. nome e nível dos jogadores que coletaram mais de 2 itens;
