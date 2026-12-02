@@ -9,7 +9,7 @@ filtros, links entre artigos, receitas com grade de crafting e uma página de es
 
 - **Aplicação:** https://minecraftpedia.streamlit.app/
 - **Código:** https://github.com/pHdo09/Minecraftpedia
-- **Grupo:** Pedro Henrique Ito Rocha, Felipe Tatsuyuki Matsuo, Gustavo Henrique de Oliveira Magalhães, Guilherme Bisse.
+- **Grupo:** Felipe Tatsuyuki Matsuo, Guilherme Bisse Alves Rodrigues, Gustavo Henrique de Oliveira Magalhães, Pedro Henrique Ito Rocha.
 
 ## Arquitetura
 ```
@@ -46,7 +46,7 @@ As regras de transformação estão em `migracao/transformar.py`; a validação 
 ## 1. Criar o banco no MongoDB Atlas (uma vez)
 1. Crie uma conta em https://www.mongodb.com/cloud/atlas e um cluster **M0 (Free)**.
 2. **Database Access** → crie um usuário com senha.
-3. **Network Access** → *Add IP Address* → `0.0.0.0/0` (o Streamlit Cloud não tem IP fixo).
+3. **Network Access** → *Add IP Address* → `0.0.0.0/0`.
 4. **Connect → Drivers** → copie a connection string `mongodb+srv://...`.
 
 ## 2. Migrar os dados
@@ -102,7 +102,3 @@ docs/                        MER e MREL de BD I
 requirements.txt             dependências do app
 .streamlit/config.toml       tema
 ```
-
-Observações:
-- Apps parados "dormem" no Community Cloud. Abra o link antes da apresentação; se aparecer o botão de acordar, clique nele.
-- Os resultados ficam em cache por 5 minutos. Para ver uma mudança no banco na hora, use *Clear cache* (tecla `C`).
